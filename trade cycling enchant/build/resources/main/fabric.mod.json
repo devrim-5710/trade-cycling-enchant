@@ -1,0 +1,24 @@
+{
+    "schemaVersion": 1,
+    "id": "trade-cycling-enchant",
+    "version": "1.0.0",
+    "name": "Trade Cycling Enchant",
+    "description": "Adds enchantment search to Trade Cycling mod for librarian villagers",
+    "authors": ["Devrim"],
+    "contact": {},
+    "license": "MIT",
+    "environment": "*",
+    "entrypoints": {
+        "client": ["com.henkelmax.trade_cycling_enchant.TradeCyclingEnchantMod"]
+    },
+    "mixins": ["trade-cycling-enchant.mixins.json"],
+    "depends": {
+        "fabricloader": ">=0.19.0",
+        "minecraft": "~26.2",
+        "java": ">=25",
+        "fabric-api": "*"
+    },
+    "suggests": {
+        "trade-cycling": "*"
+    }
+}

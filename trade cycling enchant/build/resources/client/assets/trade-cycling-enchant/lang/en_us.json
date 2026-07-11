@@ -1,0 +1,15 @@
+{
+    "key.trade-cycling-enchant.search": "Toggle Enchantment Search",
+    "category.trade-cycling-enchant": "Trade Cycling Enchant",
+    "trade-cycling-enchant.search.title": "Enchantment Search",
+    "trade-cycling-enchant.search.placeholder": "Search enchantment...",
+    "trade-cycling-enchant.search.start": "Start",
+    "trade-cycling-enchant.search.stop": "Stop",
+    "trade-cycling-enchant.search.clear": "Clear",
+    "trade-cycling-enchant.search.no_results": "No results",
+    "trade-cycling-enchant.search.cycling": "Cycling: %d",
+    "trade-cycling-enchant.search.selected": "Selected:",
+    "trade-cycling-enchant.search.found": "§aTarget enchantment found!",
+    "trade-cycling-enchant.search.max_cycles": "§cMax cycles reached without finding target enchantment",
+    "trade-cycling-enchant.search.speed": "Speed"
+}
